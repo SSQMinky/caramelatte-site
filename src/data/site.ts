@@ -30,15 +30,20 @@ export const siteConfig = {
   showMotionToggle: true,
   defaultMotionPreset: "cozy" as MotionPreset,
 
+  youtube: {
+    handle: "@caramelatte.07",
+    url: "https://www.youtube.com/@caramelatte.07",
+  },
+
   /**
-   * Replace these placeholder links & handles with Mela's live profiles before publishing.
+   * Social profile cards displayed on the Contact page.
    */
   socials: [
     {
       id: "instagram",
       platform: "Instagram",
-      handle: "@caramelatte",
-      url: "https://instagram.com/caramelatte",
+      handle: "@caramelatte.07",
+      url: "https://www.instagram.com/caramelatte.07",
       icon: "/assets/ui/social-instagram.png",
       description: "Illustrations, character art & latest works",
     },
@@ -48,9 +53,10 @@ export const siteConfig = {
       handle: "caramelatte",
       url: "https://facebook.com/caramelatte",
       icon: "/assets/ui/social-facebook.png",
+      iconAlt: "Facebook",
       description: "Updates, animations & community posts",
     },
-  ] satisfies SocialLink[],
+  ] as (SocialLink & { iconAlt?: string })[],
 
   /**
    * Optional direct contact & commission status shown beneath the social cards.

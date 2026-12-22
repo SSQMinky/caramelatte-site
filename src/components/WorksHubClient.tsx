@@ -45,30 +45,21 @@ export function WorksHubClient() {
   return (
     <div className="flex-1 flex flex-col bg-milk">
       <div className="mx-auto w-full max-w-5xl flex-1 flex flex-col items-center justify-center px-5 sm:px-8 py-10 sm:py-16">
-        {/* Figma Heading Lockup: "Welcome / to my" + "Gallery!" */}
-        <motion.div
+        {/* Figma Heading Lockup: "Welcome / to my" + "Gallery!" (Silver Midnight font) */}
+        <motion.h1
           initial={reduced ? { opacity: 1 } : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
-          className="flex flex-wrap items-center justify-center gap-3 sm:gap-5 mb-12 sm:mb-14"
+          className="flex flex-wrap items-center justify-center gap-3.5 sm:gap-5 mb-12 sm:mb-14"
         >
-          <div className="text-right font-display text-2xl sm:text-3xl font-bold leading-tight text-cocoa-deep">
+          <span className="text-right font-display text-2xl sm:text-3xl font-bold leading-tight text-cocoa-deep">
             <span className="block">Welcome</span>
             <span className="block">to my</span>
-          </div>
-          <div className="w-[210px] sm:w-[290px]">
-            <h1 className="sr-only">Welcome to my Gallery!</h1>
-            <Image
-              src="/assets/ui/heading-gallery.png"
-              alt="Gallery!"
-              width={680}
-              height={262}
-              priority
-              draggable={false}
-              className="w-full h-auto object-contain select-none"
-            />
-          </div>
-        </motion.div>
+          </span>
+          <span className="brush-heading text-[68px] sm:text-[94px] leading-[1.04]">
+            Gallery!
+          </span>
+        </motion.h1>
 
         {/* 4 Illustrated Category Cards (2x2 mobile, 4-col desktop) */}
         <div className="w-full max-w-4xl grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-7">

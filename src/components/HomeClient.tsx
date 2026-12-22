@@ -19,7 +19,7 @@ export function HomeClient() {
   return (
     <div className="relative flex-1 flex flex-col bg-cream paper-grain overflow-hidden">
       <div className="mx-auto w-full max-w-6xl flex-1 grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-4 px-5 sm:px-8 pt-8 sm:pt-12 lg:pt-6 pb-0">
-        {/* Left Column: Tagline + Sweetness! + Tactile Pill Buttons */}
+        {/* Left Column: Tagline + Sweetness! (Silver Midnight font) + Tactile Pill Buttons */}
         <div className="lg:col-span-6 flex flex-col items-center text-center z-10 lg:pb-12">
           <motion.p
             initial={reduced ? { opacity: 1 } : { opacity: 0, y: 10 }}
@@ -30,7 +30,7 @@ export function HomeClient() {
             Gracing you with
           </motion.p>
 
-          <motion.div
+          <motion.h1
             initial={
               reduced
                 ? { opacity: 1 }
@@ -46,24 +46,15 @@ export function HomeClient() {
                 ? { type: "spring", stiffness: 280, damping: 16, delay: 0.08 }
                 : { duration: 0.5, ease: [0.22, 1, 0.36, 1], delay: 0.08 }
             }
-            className="mt-1 sm:mt-2 w-full max-w-[340px] sm:max-w-[460px] md:max-w-[500px]"
+            className="mt-1 brush-heading text-[68px] sm:text-[92px] md:text-[108px] leading-[1.05]"
           >
-            <h1 className="sr-only">Gracing you with Sweetness! — caramelatte</h1>
-            <Image
-              src="/assets/ui/heading-sweetness.png"
-              alt="Sweetness!"
-              width={848}
-              height={208}
-              priority
-              draggable={false}
-              className="w-full h-auto object-contain select-none"
-            />
-          </motion.div>
+            Sweetness!
+          </motion.h1>
 
           {/* Stacked Navigation Pills matching Figma */}
           <nav
             aria-label="Hero portfolio sections"
-            className="mt-7 sm:mt-9 flex flex-col items-center gap-3.5 w-full max-w-[230px]"
+            className="mt-7 sm:mt-8 flex flex-col items-center gap-3.5 w-full max-w-[230px]"
           >
             {heroLinks.map((item, idx) => (
               <motion.div

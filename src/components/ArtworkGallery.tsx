@@ -83,7 +83,7 @@ export function ArtworkGallery({
           className="mb-8 sm:mb-10 flex flex-col sm:flex-row sm:items-end justify-between gap-2"
         >
           <div>
-            <h1 className="font-display text-2xl sm:text-3xl font-bold text-cocoa-deep tracking-tight">
+            <h1 className="brush-heading text-5xl sm:text-6xl leading-[1.08]">
               {title}
             </h1>
             {subtitle && (

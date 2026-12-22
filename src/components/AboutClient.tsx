@@ -21,7 +21,7 @@ export function AboutClient() {
             transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-7 flex flex-col items-start"
           >
-            <motion.div
+            <motion.p
               initial={
                 reduced
                   ? { opacity: 1 }
@@ -35,18 +35,10 @@ export function AboutClient() {
                   ? { type: "spring", stiffness: 320, damping: 16 }
                   : { duration: 0.4 }
               }
-              className="w-[105px] sm:w-[130px] mb-3"
+              className="brush-heading text-[68px] sm:text-[84px] leading-none mb-2"
             >
-              <Image
-                src="/assets/ui/heading-hi.png"
-                alt="Hi!"
-                width={268}
-                height={242}
-                priority
-                draggable={false}
-                className="w-full h-auto object-contain select-none"
-              />
-            </motion.div>
+              Hi!
+            </motion.p>
 
             <h1 className="font-display text-3xl sm:text-4xl font-bold text-cocoa-deep tracking-tight">
               I&apos;m Mela!

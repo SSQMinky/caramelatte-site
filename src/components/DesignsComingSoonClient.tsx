@@ -68,7 +68,7 @@ export function DesignsComingSoonClient() {
           <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-cocoa-muted">
             Designs
           </p>
-          <h1 className="mt-2 font-display text-3xl sm:text-4xl font-bold text-cocoa-deep tracking-tight">
+          <h1 className="mt-2 brush-heading text-5xl sm:text-6xl leading-[1.1]">
             Sweet designs are baking!
           </h1>
           <p className="mt-3 max-w-md mx-auto text-sm sm:text-base leading-relaxed text-cocoa">

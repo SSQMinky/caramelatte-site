@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Nunito, Quicksand } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { siteConfig } from "@/data/site";
 import { MotionProvider } from "@/components/MotionProvider";
@@ -16,6 +17,14 @@ const quicksand = Quicksand({
   variable: "--font-quicksand",
   subsets: ["latin"],
   weight: ["500", "600", "700"],
+  display: "swap",
+});
+
+const silverMidnight = localFont({
+  src: "./fonts/SilverMidnight.otf",
+  variable: "--font-silver-midnight",
+  weight: "400",
+  style: "normal",
   display: "swap",
 });
 
@@ -59,7 +68,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${nunito.variable} ${quicksand.variable} h-full antialiased`}
+      className={`${nunito.variable} ${quicksand.variable} ${silverMidnight.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream text-cocoa font-sans">
         <MotionProvider>

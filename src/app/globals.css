@@ -34,6 +34,7 @@
     sans-serif;
   --font-display: var(--font-quicksand), "Quicksand", ui-sans-serif, system-ui,
     sans-serif;
+  --font-header: var(--font-silver-midnight), cursive;
 }
 
 html {
@@ -51,6 +52,14 @@ body {
 ::selection {
   background-color: #f4c890;
   color: #4f2d19;
+}
+
+/* Signature Figma Silver Midnight brush-script header with warm peach drop shadow */
+.brush-heading {
+  font-family: var(--font-header);
+  font-weight: 400;
+  color: var(--ink-cocoa);
+  text-shadow: 0.035em 0.045em 0 #f4cd98;
 }
 
 /* Subtle paper grain overlay for warm illustrated depth */

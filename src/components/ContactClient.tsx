@@ -9,6 +9,19 @@ import { useMotionPreset } from "@/components/MotionProvider";
 import { BackButton } from "@/components/BackButton";
 import { SiteFooter } from "@/components/SiteFooter";
 
+function YouTubeIcon({ className = "h-4 w-4" }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+      className={className}
+    >
+      <path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.88.55 9.38.55 9.38.55s7.5 0 9.38-.55a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z" />
+    </svg>
+  );
+}
+
 export function ContactClient() {
   const { isPlayful, reduced } = useMotionPreset();
   const [copied, setCopied] = useState(false);
@@ -114,6 +127,16 @@ export function ContactClient() {
                         </>
                       )}
                     </button>
+                    <a
+                      href={siteConfig.youtube.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      id="contact-youtube-link"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-cream border border-soft-border px-4 py-2 text-xs sm:text-sm font-bold text-cocoa-deep hover:bg-pill/80 transition-colors"
+                    >
+                      <YouTubeIcon className="h-4 w-4" />
+                      {siteConfig.youtube.handle}
+                    </a>
                   </div>
                 )}
               </div>
