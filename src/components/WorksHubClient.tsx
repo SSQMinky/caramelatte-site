@@ -4,24 +4,37 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { fanWorks, originals } from "@/data/artworks";
+import { videos } from "@/data/videos";
 import { useMotionPreset } from "@/components/MotionProvider";
 import { BackButton } from "@/components/BackButton";
 import { SiteFooter } from "@/components/SiteFooter";
 
-const galleryCategories = [
+interface GalleryCategory {
+  id: string;
+  label: string;
+  href: string;
+  icon: string;
+  hoverIcon?: string;
+  count: string;
+}
+
+const galleryCategories: GalleryCategory[] = [
   {
     id: "fan-works",
     label: "FAN WORKS",
     href: "/works/fan-works",
     icon: "/assets/ui/icon-fan-works.png",
-    count: "18 pieces",
+    hoverIcon: "/assets/ui/icon-fanworks-002.png",
+    count: `${fanWorks.length} pieces`,
   },
   {
     id: "originals",
     label: "ORIGINALS",
     href: "/works/originals",
-    icon: "/assets/ui/icon-originals.png",
-    count: "9 pieces",
+    icon: "/assets/ui/icon-originals-002.png",
+    hoverIcon: "/assets/ui/icon-originals.png",
+    count: `${originals.length} pieces`,
   },
   {
     id: "designs",
@@ -35,7 +48,8 @@ const galleryCategories = [
     label: "VIDEO EDITS",
     href: "/works/video-edits",
     icon: "/assets/ui/icon-video-edits.png",
-    count: "4 videos",
+    hoverIcon: "/assets/ui/icon-fanworks-002.png",
+    count: `${videos.length} videos`,
   },
 ];
 
@@ -110,20 +124,41 @@ export function WorksHubClient() {
                       ? { type: "spring", stiffness: 420, damping: 16 }
                       : { duration: 0.2 }
                   }
-                  className="relative flex aspect-square w-full items-center justify-center rounded-[26px] border-2 border-soft-border/90 group-hover:border-caramel-border bg-white p-5 sm:p-6 shadow-[0_8px_22px_-10px_rgba(119,76,50,0.16)] group-hover:shadow-[0_18px_32px_-12px_rgba(119,76,50,0.26)] transition-colors duration-250"
+                  className="relative flex aspect-square w-full items-center justify-center rounded-[26px] border-2 border-soft-border/90 group-hover:border-caramel-border group-focus-visible:border-cocoa bg-white p-5 sm:p-6 shadow-[0_8px_22px_-10px_rgba(119,76,50,0.16)] group-hover:shadow-[0_18px_32px_-12px_rgba(119,76,50,0.26)] transition-colors duration-250"
                 >
-                  <Image
-                    src={cat.icon}
-                    alt={`${cat.label} doodle illustration`}
-                    width={190}
-                    height={190}
-                    draggable={false}
-                    className={`w-[78%] h-[78%] object-contain select-none transition-transform duration-300 ${
+                  <div
+                    className={`relative w-[78%] h-[78%] transition-transform duration-300 ${
                       isPlayful
                         ? "group-hover:scale-110 group-hover:-rotate-3"
                         : "group-hover:scale-105"
                     }`}
-                  />
+                  >
+                    <Image
+                      src={cat.icon}
+                      alt={`${cat.label} doodle illustration`}
+                      fill
+                      sizes="190px"
+                      priority
+                      draggable={false}
+                      className={`object-contain select-none ${
+                        cat.hoverIcon
+                          ? "opacity-100 group-hover:opacity-0 group-focus-visible:opacity-0 transition-opacity duration-75"
+                          : ""
+                      }`}
+                    />
+                    {cat.hoverIcon && (
+                      <Image
+                        src={cat.hoverIcon}
+                        alt=""
+                        aria-hidden="true"
+                        fill
+                        sizes="190px"
+                        priority
+                        draggable={false}
+                        className="object-contain select-none opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-75"
+                      />
+                    )}
+                  </div>
                 </motion.div>
 
                 {/* Warm Peach Pill Label matching Figma */}

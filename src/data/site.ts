@@ -1,11 +1,12 @@
 export type MotionPreset = "cozy" | "playful";
 
 export interface SocialLink {
-  id: "instagram" | "facebook";
+  id: "instagram" | "facebook" | "x";
   platform: string;
   handle: string;
   url: string;
   icon: string;
+  iconAlt?: string;
   description: string;
 }
 
