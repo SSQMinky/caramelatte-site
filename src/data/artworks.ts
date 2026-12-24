@@ -172,6 +172,15 @@ export const fanWorks: Artwork[] = [
     collection: "fan-works",
     focalPoint: "center 22%",
   },
+  {
+    id: "toxinelle",
+    title: "La Toxinelle",
+    category: "Miraculous Ladybug",
+    software: "Clip Studio Paint",
+    image: "/assets/fan-works/toxinelle.png",
+    collection: "fan-works",
+    focalPoint: "center 22%",
+  },
 ];
  
 export const originals: Artwork[] = [
