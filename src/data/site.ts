@@ -77,6 +77,6 @@ export const siteConfig = {
     show: true,
     open: true,
     label: "Open for Commissions & Collaborations",
-    note: "Send a DM on Instagram or Facebook, or drop an email to chat about your idea!",
+    note: "Send a DM on Instagram, X or Facebook, or drop an email to chat about your idea!",
   },
 } as const;
