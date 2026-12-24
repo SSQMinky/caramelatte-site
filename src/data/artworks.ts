@@ -173,7 +173,7 @@ export const fanWorks: Artwork[] = [
     focalPoint: "center 22%",
   },
 ];
-
+ 
 export const originals: Artwork[] = [
   {
     id: "all-i-need",
