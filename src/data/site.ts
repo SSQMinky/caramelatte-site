@@ -56,13 +56,22 @@ export const siteConfig = {
       iconAlt: "Facebook",
       description: "Updates, animations & community posts",
     },
+    {
+      id: "x",
+      platform: "X",
+      handle: "caramelatte_24",
+      url: "https://x.com/caramelatte_24",
+      icon: "/assets/ui/social-x.png",
+      iconAlt: "X",
+      description: "Illustrations, character art & latest works",
+    },
   ] as (SocialLink & { iconAlt?: string })[],
 
   /**
    * Optional direct contact & commission status shown beneath the social cards.
    * Set `email` to "" to hide the email button.
    */
-  email: "hello@caramelatte.art",
+  email: "fcarmelamgarcia24@gmail.com",
   commissionStatus: {
     show: true,
     open: true,
