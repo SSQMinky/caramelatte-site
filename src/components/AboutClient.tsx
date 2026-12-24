@@ -50,7 +50,7 @@ export function AboutClient() {
                 <strong className="font-extrabold text-cocoa-deep">
                   caramelatte
                 </strong>{" "}
-                — I&apos;m an artist and a designer from the Philippines!
+                — I&apos;m an illustrator and a designer from the Philippines!
               </p>
 
               <p>
