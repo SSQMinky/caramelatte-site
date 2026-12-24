@@ -181,6 +181,15 @@ export const fanWorks: Artwork[] = [
     collection: "fan-works",
     focalPoint: "center 22%",
   },
+  {
+    id: "lynx-of-the-dawn",
+    title: "Lynx of the Dawn",
+    category: "Banana Fish",
+    software: "Adobe Photoshop",
+    image: "/assets/fan-works/lynx-of-the-dawn.png",
+    collection: "fan-works",
+    focalPoint: "center 35%",
+  },
 ];
  
 export const originals: Artwork[] = [
