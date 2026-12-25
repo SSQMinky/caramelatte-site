@@ -243,7 +243,7 @@ export const originals: Artwork[] = [
     title: "Finn: Walk Cycle",
     category: "Original character",
     software: "Krita",
-    image: "/assets/originals/finn-walk-cycle.webp",
+    image: "/assets/originals/finn-walk-cycle-002.gif",
     collection: "originals",
     focalPoint: "center 40%",
   },
